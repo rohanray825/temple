@@ -1,0 +1,19 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+app/google-services.json
+admin/.next/
+admin/node_modules/
+admin/.env.local
+admin/*.log
+admin/*.tsbuildinfo
+functions/node_modules/
+local.properties
+*.iml
+captures/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
